@@ -1,0 +1,26 @@
+[
+  {
+    "transcript": "Une heure et demie, une dizaine de surfeurs, deux bateaux de pêche, j'avais de la crème solaire, mousse marron près de l'émissaire.",
+    "expected": { "duration_min": 90, "watersports": 10, "boats_fishing": 2, "products": ["sunscreen"], "pollution": ["foam", "color"] }
+  },
+  {
+    "transcript": "45 minutes, on était trois à l'eau, pas de bateaux, eau propre, rien mis sur la peau.",
+    "expected": { "duration_min": 45, "watersports": 3, "boats_fishing": 0, "boats_leisure": 0, "boats_sail": 0, "trash_level": 0, "products": [] }
+  },
+  {
+    "transcript": "Deux heures. Une vingtaine de surfeurs et cinq baigneurs. Un voilier au large. Beaucoup de déchets plastiques sur le bord, ça sentait mauvais.",
+    "expected": { "duration_min": 120, "watersports": 20, "bathers": 5, "boats_sail": 1, "pollution": ["plastic", "odor"] }
+  },
+  {
+    "transcript": "Session courte, 30 minutes, kite avec quatre autres riders, crème solaire et déo, un jet-ski qui tournait.",
+    "expected": { "duration_min": 30, "watersports": 4, "boats_leisure": 1, "products": ["sunscreen", "perfume"] }
+  },
+  {
+    "transcript": "Super session, presque personne, juste quelques déchets, j'ai fumé une clope avant d'y aller.",
+    "expected": { "trash_level": 1, "products": ["cigarette"], "duration_min": null }
+  },
+  {
+    "transcript": "Une heure. Film gras irisé sur l'eau près du port, trois bateaux de loisir, une quinzaine de surfeurs.",
+    "expected": { "duration_min": 60, "pollution": ["hydrocarbon"], "boats_leisure": 3, "watersports": 15 }
+  }
+]
